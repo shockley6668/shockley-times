@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="VISUAL LAYOUT REFERENCE ONLY. NEWSPAPER-PRODUCTION.md is authoritative. Ignore all placeholder wording, dates, puzzle data, gray boxes, and implied subjects.">
+<title>The Firstname Times — Template</title>
+<link rel="stylesheet" href="edition.css">
+<style>
+  body::before {
+    content: "VISUAL REFERENCE ONLY - IGNORE PLACEHOLDER CONTENT; NEWSPAPER-PRODUCTION.md IS AUTHORITATIVE";
+    position: fixed;
+    top: 0.055in;
+    left: 0.32in;
+    right: 0.32in;
+    color: #777;
+    font-family: "Libre Franklin", sans-serif;
+    font-size: 4.2pt;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-align: center;
+  }
+  .nameplate { font-size: 48pt; line-height: 0.90; }
+  .img-a3lead { width: 5.21in; height: 1.45in; margin: 0 0 0.06in; }
+  .img-hf { height: 1.38in; }
+  .takeaway-top { height: 0.12in; }
+  .a3-c2-inset { margin: 0.08in 0.06in 0 0.14in; }
+  .feat-wrap { width: 7.86in; table-layout: fixed; margin-top: 0.04in; }
+  .feat-wrap td { vertical-align: top; }
+  .feat-wrap .photo { width: 5.21in; padding: 0; }
+  .feat-wrap .photo img { margin: 0; }
+  .feat-wrap .l { width: 2.56in; padding: 0 0.08in 0 0; }
+  .feat-wrap .m, .feat-wrap .r {
+    width: 2.65in;
+    border-left: 0.38pt solid #111;
+  }
+  .feat-r-inset, .feat-m-inset { margin-left: 0.12in; margin-right: 0.06in; }
+  .excerpt-cols { width: 7.86in; table-layout: fixed; margin: 0.04in 0 0.055in; }
+  .excerpt-cols td { vertical-align: top; }
+  .excerpt-cols .l { width: 2.56in; padding: 0 0.08in 0 0; }
+  .excerpt-cols .m, .excerpt-cols .r { width: 2.65in; border-left: 0.38pt solid #111; }
+  .excerpt-cols .inset { margin-left: 0.12in; margin-right: 0.06in; }
+  .summary-wrap { margin-top: 0.035in; }
+  .summary-runin {
+    font-family: "Libre Franklin", sans-serif;
+    font-size: 6.1pt;
+    font-weight: 800;
+    letter-spacing: 0.055em;
+    text-transform: uppercase;
+  }
+  .summary-cols { width: 7.86in; table-layout: fixed; }
+  .summary-cols .l { width: 2.56in; padding: 0 0.08in 0 0; }
+  .summary-cols .m, .summary-cols .r { width: 2.65in; border-left: 0.38pt solid #111; }
+  .summary-cols .inset { margin-left: 0.12in; margin-right: 0.06in; }
+  .comics { margin-bottom: 0 !important; }
+  .puz-mid { margin-bottom: 0.34in !important; }
+  .jumble { margin-bottom: 0.34in !important; }
+</style>
+</head>
+<body>
+
+<section class="sheet">
+<div class="canvas">
+  <header class="masthead">
+    <div class="motto">We checked your phone, so you don’t have to.</div>
+    <div class="nameplate">The Firstname Times</div>
+    <div class="mast-rules"></div>
+    <div class="dateline">Vol. 1 — Wednesday, September 2, 2026 — Your City — AS OF 8:00 A.M.</div>
+  </header>
+
+  <table class="a1-main">
+    <tr>
+      <td class="lead-td">
+        <div class="kicker">Your Day</div>
+        <h1 class="hed-a1">Lorem ipsum dolor sit amet, consectetur adipiscing</h1>
+        <p class="deck">Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud.</p>
+        <img class="img-lead" src="img-template/a1-lead.png" alt="">
+        <table class="body2">
+          <tr>
+            <td class="c1 body">
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>
+              <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.</p>
+            </td>
+            <td class="c2 body">
+              <p>Sunt in culpa qui officia deserunt mollit anim id est laborum. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
+              <p>Integer vitae justo eget magna fermentum iaculis eu non diam. Nunc sed blandit libero volutpat sed cras ornare arcu dui.</p>
+            </td>
+          </tr>
+        </table>
+
+        <div class="block-label">Today</div>
+        <table class="list-block"><tr>
+          <td class="list-time">9:00 a.m.</td>
+          <td><div class="list-title">Lorem ipsum dolor sit</div><p class="list-dek">Consectetur adipiscing elit, sed do eiusmod.</p></td>
+          <td class="list-meta">Video</td>
+        </tr></table>
+        <table class="list-block"><tr>
+          <td class="list-time">10:30 a.m.</td>
+          <td><div class="list-title">Tempor incididunt ut labore</div></td>
+          <td class="list-meta"></td>
+        </tr></table>
+        <table class="list-block"><tr>
+          <td class="list-time">12:00 p.m.</td>
+          <td><div class="list-title">Dolore magna aliqua</div><p class="list-dek">Ut enim ad minim veniam, quis nostrud.</p></td>
+          <td class="list-meta">Optional</td>
+        </tr></table>
+        <table class="list-block"><tr>
+          <td class="list-time">2:00 p.m.</td>
+          <td><div class="list-title">Exercitation ullamco laboris</div></td>
+          <td class="list-meta">Hold</td>
+        </tr></table>
+        <table class="list-block"><tr>
+          <td class="list-time">4:30 p.m.</td>
+          <td><div class="list-title">Nisi ut aliquip ex ea</div><p class="list-dek">Commodo consequat. Duis aute irure dolor.</p></td>
+          <td class="list-meta">Weekly</td>
+        </tr></table>
+
+        <div class="block-label">This Week</div>
+        <div class="week-item"><strong>Thursday</strong> — Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</div>
+        <div class="week-item"><strong>Friday</strong> — Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi.</div>
+        <div class="week-item"><strong>Saturday</strong> — Duis aute irure dolor in reprehenderit in voluptate velit esse cillum.</div>
+        <div class="week-item"><strong>Monday</strong> — Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia.</div>
+      </td>
+      <td class="rail-td">
+        <div class="block-label">Weather</div>
+        <div class="wx-hl">70° / 55° <span>High / Low</span></div>
+        <p class="wx-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Tonight: ut enim ad minim veniam, quis nostrud.</p>
+        <img class="img-weather" src="img-template/a1-weather.png" alt="">
+        <table class="wx-out">
+          <tr><td class="d">Thu</td><td>Lorem ipsum dolor</td><td class="f">68 / 54</td></tr>
+          <tr><td class="d">Fri</td><td>Sit amet, consectetur</td><td class="f">71 / 56</td></tr>
+          <tr><td class="d">Sat</td><td>Adipiscing elit</td><td class="f">72 / 57</td></tr>
+          <tr><td class="d">Sun</td><td>Sed do eiusmod</td><td class="f">69 / 55</td></tr>
+        </table>
+
+        <div class="block-label">Needs a Look</div>
+        <div class="look">
+          <div class="look-k">From a colleague <span class="r">Action</span></div>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+        <div class="look">
+          <div class="look-k">A sender <span class="r">Rsvp</span></div>
+          <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
+        </div>
+        <div class="look">
+          <div class="look-k">Another sender <span class="r">Reply</span></div>
+          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        </div>
+        <div class="look">
+          <div class="look-k">A note <span class="r">Fyi</span></div>
+          <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim.</p>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+  <table class="band">
+    <tr>
+      <td class="l">
+        <div class="block-label">Tonight</div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+      </td>
+      <td class="mid">
+        <div class="block-label">Arriving</div>
+        <p>Ut enim ad minim veniam, quis nostrud exercitation. Duis aute irure dolor in reprehenderit.</p>
+      </td>
+      <td class="r">
+        <div class="block-label">Due</div>
+        <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt.</p>
+      </td>
+    </tr>
+  </table>
+  <div class="folio-foot">The Firstname Times — September 2, 2026 — A1</div>
+</div>
+</section>
+
+<section class="sheet sheet-interior">
+<div class="canvas">
+  <table class="folio-top"><tr>
+    <td class="folio-l">The Firstname Times</td>
+    <td class="folio-c">Wednesday, September 2, 2026</td>
+    <td class="folio-r">A2</td>
+  </tr></table>
+  <div class="section-row">Inbox</div>
+
+  <div class="feat-block">
+    <div class="kicker">Publication</div>
+    <h2 class="hed-inbox">Lorem ipsum dolor sit amet consectetur adipiscing elit</h2>
+    <p class="deck-in">Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+    <div class="byline">By A. Writer</div>
+    <table class="excerpt-cols"><tr>
+      <td class="l body"><p>Quisque sit amet est et sapien ullamcorper pharetra. Vestibulum erat wisi, condimentum sed, commodo vitae, ornare sit amet, wisi.</p><p>Aenean fermentum, elit eget tincidunt condimentum, eros ipsum rutrum orci.</p><p>Donec non enim in turpis pulvinar facilisis.</p><p>Ut felis. Praesent dapibus, neque id cursus faucibus, tortor neque egestas augue, eu vulputate magna eros eu erat.</p><p>Aliquam erat volutpat. Nam dui mi, tincidunt quis, accumsan porttitor, facilisis luctus, metus.</p></td>
+      <td class="m body"><div class="inset"><p>Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus.</p><p>Omnis voluptas assumenda est, omnis dolor repellendus.</p><p>Integer vitae libero ac risus egestas placerat.</p><p>Phasellus ultrices nulla quis nibh. Quisque a lectus. Donec consectetuer ligula vulputate sem tristique cursus.</p><p>Nam nulla quam, gravida non, commodo a, sodales sit amet, nisi.</p></div></td>
+      <td class="r body"><div class="inset"><p>Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae.</p><p>Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur.</p><p>Praesent dapibus neque id cursus faucibus.</p><p>Pellentesque fermentum dolor. Aliquam quam lectus, facilisis auctor, ultrices ut, elementum vulputate, nunc.</p><p>Sed adipiscing ornare risus. Morbi est est, blandit sit amet, sagittis vel, euismod vel, velit.</p></div></td>
+    </tr></table>
+    <table class="feat-wrap"><tr>
+      <td class="photo" colspan="2"><img class="img-fable" src="img-template/a2-fable.png" alt=""></td>
+      <td class="r"><div class="feat-r-inset body"><p><span class="summary-runin">Editor's summary:</span> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.</p><div class="credit">example.com / sample-story</div></div></td>
+    </tr></table>
+  </div>
+
+  <div class="feat-block">
+    <div class="kicker">Another Publication</div>
+    <h2 class="hed-inbox">Ut enim ad minim veniam quis nostrud exercitation</h2>
+    <p class="deck-in">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.</p>
+    <div class="byline">By B. Correspondent</div>
+    <table class="excerpt-cols"><tr>
+      <td class="l body"><p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p><p>Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</p><p>Morbi in sem quis dui placerat ornare.</p><p>Praesent dapibus, neque id cursus faucibus, tortor neque egestas augue, eu vulputate magna eros eu erat.</p><p>Aliquam erat volutpat. Nam dui mi, tincidunt quis, accumsan porttitor, facilisis luctus, metus.</p></td>
+      <td class="m body"><div class="inset"><p>Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.</p><p>Vestibulum erat wisi, condimentum sed, commodo vitae, ornare sit amet, wisi.</p><p>Phasellus ultrices nulla quis nibh.</p><p>Quisque a lectus. Donec consectetuer ligula vulputate sem tristique cursus.</p><p>Nam nulla quam, gravida non, commodo a, sodales sit amet, nisi.</p></div></td>
+      <td class="r body"><div class="inset"><p>Aenean fermentum, elit eget tincidunt condimentum. Integer vitae justo eget magna fermentum iaculis eu non diam.</p><p>Nunc sed blandit libero volutpat sed cras ornare arcu dui.</p><p>Aliquam tincidunt mauris eu risus.</p><p>Vestibulum auctor dapibus neque. Nunc dignissim risus id metus.</p><p>Cras ornare tristique elit. Vivamus vestibulum nulla nec ante.</p></div></td>
+    </tr></table>
+    <table class="feat-wrap"><tr>
+      <td class="photo" colspan="2"><img class="img-hf" src="img-template/a2-hf.png" alt=""></td>
+      <td class="r"><div class="feat-r-inset body"><p><span class="summary-runin">Editor's summary:</span> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><p>Sunt in culpa qui officia deserunt mollit anim id est laborum.</p><div class="credit">example.com / another-story</div></div></td>
+    </tr></table>
+  </div>
+  <div class="folio-foot">The Firstname Times — September 2, 2026 — A2</div>
+</div>
+</section>
+
+<section class="sheet sheet-interior">
+<div class="canvas">
+  <table class="folio-top"><tr>
+    <td class="folio-l">The Firstname Times</td>
+    <td class="folio-c">Wednesday, September 2, 2026</td>
+    <td class="folio-r">A3</td>
+  </tr></table>
+  <div class="section-row">Inbox</div>
+
+  <table class="a3-top">
+    <tr>
+      <td class="lead3">
+        <div class="kicker">A Third Publication</div>
+        <h2 class="hed-inbox">Consectetur adipiscing elit sed do eiusmod tempor</h2>
+        <p class="deck-in">Incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud.</p>
+        <div class="byline">By C. Editor</div>
+        <img class="img-a3lead" src="img-template/a3-lead.png" alt="">
+        <table class="body2">
+          <tr>
+            <td class="c1 body">
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+              <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+              <p>Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus. Omnis voluptas assumenda est, omnis dolor repellendus.</p>
+            </td>
+            <td class="c2">
+              <div class="a3-c2-inset body">
+                <p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper.</p>
+                <p>Aenean ultricies mi vitae est. Mauris placerat eleifend leo. Quisque sit amet est et sapien ullamcorper pharetra.</p>
+                <p>Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores.</p>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td class="brief">
+        <div class="kicker">A Brief</div>
+        <h2 class="hed-brief">Laboris nisi ut aliquip ex ea commodo</h2>
+        <div class="body">
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.</p>
+          <p>Sunt in culpa qui officia deserunt mollit anim id est laborum. Pellentesque habitant morbi tristique senectus et netus.</p>
+          <p>Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus. Omnis voluptas assumenda est, omnis dolor repellendus.</p>
+          <p>Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.</p>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+  <div class="a3-secondary">
+    <div class="kicker">A Fourth Publication</div>
+    <h2 class="hed-brief">Magna aliqua ut enim ad minim veniam</h2>
+    <table class="body3"><tr>
+      <td class="l body"><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p></td>
+      <td class="m body"><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p></td>
+      <td class="r body"><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><div class="credit">example.com · A sample story</div></td>
+    </tr></table>
+  </div>
+
+  <div class="section-row">The Town</div>
+  <table class="town">
+    <tr>
+      <td class="l">
+        <div class="kicker">Recommended</div>
+        <div class="item">
+          <h3 class="hed-sm">Lorem ipsum dolor sit amet</h3>
+          <p>Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus.</p>
+        </div>
+        <div class="item">
+          <h3 class="hed-sm">Ut enim ad minim veniam</h3>
+          <p>Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates.</p>
+        </div>
+
+      </td>
+      <td class="r">
+        <div class="kicker">On the Town</div>
+        <img class="img-cindy" src="img-template/a3-cindy.png" alt="">
+        <div class="item">
+          <h3 class="hed-sm">Dolor sit amet, consectetur</h3>
+          <p>Tonight, a sample listing. Venue in a neighborhood. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+        <div class="item">
+          <h3 class="hed-sm">Adipiscing elit, sed do</h3>
+          <p>Friday, a second sample listing. Another venue, another neighborhood. Ut enim ad minim veniam.</p>
+        </div>
+      </td>
+    </tr>
+  </table>
+  <div class="folio-foot">The Firstname Times — September 2, 2026 — A3</div>
+</div>
+</section>
+
+<section class="sheet sheet-interior">
+<div class="canvas">
+  <table class="folio-top"><tr>
+    <td class="folio-l">The Firstname Times</td>
+    <td class="folio-c">Wednesday, September 2, 2026</td>
+    <td class="folio-r">A4</td>
+  </tr></table>
+  <div class="section-row">Puzzles</div>
+
+  <table class="comics">
+    <tr>
+      <td><img class="img-comic" src="img-template/comic-1.png" alt=""></td>
+      <td class="g">&nbsp;</td>
+      <td><img class="img-comic" src="img-template/comic-2.png" alt=""></td>
+      <td class="g">&nbsp;</td>
+      <td><img class="img-comic" src="img-template/comic-3.png" alt=""></td>
+    </tr>
+  </table>
+  <table class="comic-captions">
+    <tr>
+      <td>[SHORT PANEL SUBTITLE]</td>
+      <td class="g">&nbsp;</td>
+      <td>[SHORT PANEL SUBTITLE]</td>
+      <td class="g">&nbsp;</td>
+      <td>[SHORT PANEL SUBTITLE]</td>
+    </tr>
+  </table>
+
+  <!-- Rebuild the complete crossword every edition. Only this module's position and dimensions are reusable. -->
+  <table class="puz-mid">
+    <tr>
+      <td class="l">
+        <div class="kicker">Mini Crossword</div>
+        <table class="xw-and-clues">
+          <tr>
+            <td class="gridtd">
+              <table class="xw">
+                <tr>
+                  <td class="blk"></td>
+                  <td class="blk"></td>
+                  <td><span class="n">1</span></td>
+                  <td><span class="n">2</span></td>
+                  <td><span class="n">3</span></td>
+                </tr>
+                <tr>
+                  <td class="blk"></td>
+                  <td><span class="n">4</span></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td><span class="n">5</span></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td><span class="n">6</span></td>
+                  <td></td>
+                  <td></td>
+                  <td></td>
+                  <td class="blk"></td>
+                </tr>
+                <tr>
+                  <td><span class="n">7</span></td>
+                  <td></td>
+                  <td></td>
+                  <td class="blk"></td>
+                  <td class="blk"></td>
+                </tr>
+              </table>
+            </td>
+            <td>
+              <div class="clues">
+                <h4>Across</h4>
+                <p><strong>1</strong> [PERSONALIZED CLUE]</p>
+                <p><strong>4</strong> [GENERAL CLUE]</p>
+                <p><strong>5</strong> [PERSONALIZED CLUE]</p>
+                <p><strong>6</strong> [GENERAL CLUE]</p>
+                <p><strong>7</strong> [PERSONALIZED CLUE]</p>
+                <h4 class="dn">Down</h4>
+                <p><strong>1</strong> [GENERAL CLUE]</p>
+                <p><strong>2</strong> [PERSONALIZED CLUE]</p>
+                <p><strong>3</strong> [GENERAL CLUE]</p>
+                <p><strong>4</strong> [PERSONALIZED CLUE]</p>
+                <p><strong>5</strong> [GENERAL CLUE]</p>
+              </div>
+            </td>
+          </tr>
+        </table>
+        <div class="xw-ans">[GENERATE AND VERIFY A NEW COMPLETE ANSWER KEY]</div>
+      </td>
+      <td class="r">
+        <div class="kicker">Dear Times</div>
+        <h2 class="hed-dear">Lorem ipsum, or dolor sit amet?</h2>
+        <div class="letter">
+          <p><span class="sal">Dear Times,</span> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Duis aute irure dolor in reprehenderit?</p>
+        </div>
+        <div class="sig">— A. Neighbor, Your City</div>
+        <hr class="reply-rule">
+        <div class="reply">
+          <p><span class="sal">Dear A.,</span> Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+          <p>Excepteur sint occaecat cupidatat non proident. Sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        </div>
+        <div class="sig">— The Times</div>
+      </td>
+    </tr>
+  </table>
+
+  <div class="jumble">
+    <div class="kicker">Jumble</div>
+    <p class="jumble-instr">Unscramble the four words. Circled boxes spell the bonus.</p>
+    <table class="j-row">
+      <tr>
+        <td>
+          <div class="j-scramble">MLOER</div>
+          <div class="j-boxes">
+            <span class="jbox"></span><span class="jbox circ"></span><span class="jbox"></span><span class="jbox"></span><span class="jbox"></span>
+          </div>
+        </td>
+        <td>
+          <div class="j-scramble">PUMIS</div>
+          <div class="j-boxes">
+            <span class="jbox"></span><span class="jbox"></span><span class="jbox circ"></span><span class="jbox"></span><span class="jbox"></span>
+          </div>
+        </td>
+        <td>
+          <div class="j-scramble">RLDOO</div>
+          <div class="j-boxes">
+            <span class="jbox circ"></span><span class="jbox"></span><span class="jbox"></span><span class="jbox"></span><span class="jbox"></span>
+          </div>
+        </td>
+        <td>
+          <div class="j-scramble">TSIA</div>
+          <div class="j-boxes">
+            <span class="jbox"></span><span class="jbox circ"></span><span class="jbox"></span><span class="jbox"></span>
+          </div>
+        </td>
+      </tr>
+    </table>
+    <div class="j-ans">LOREM &nbsp; IPSUM &nbsp; DOLOR &nbsp; SIT &nbsp; · &nbsp; AMET</div>
+  </div>
+
+  <table class="class-row">
+    <tr>
+      <td class="l">
+        <div class="kicker">Wanted</div>
+        <div class="ad">
+          <h4>Lorem ipsum dolor sit amet</h4>
+          <p>Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+        <div class="ad">
+          <h4>Ut enim ad minim veniam</h4>
+          <p>Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </div>
+      </td>
+      <td class="mid">
+        <div class="kicker">For Sale</div>
+        <div class="ad">
+          <h4>Duis aute irure dolor</h4>
+          <p>In reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        </div>
+        <div class="ad">
+          <h4>Excepteur sint occaecat</h4>
+          <p>Cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        </div>
+      </td>
+      <td class="r">
+        <div class="kicker">Notices</div>
+        <div class="ad">
+          <h4>Pellentesque habitant morbi</h4>
+          <p>Tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam.</p>
+        </div>
+        <div class="ad">
+          <h4>Donec eu libero sit amet</h4>
+          <p>Quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.</p>
+        </div>
+      </td>
+    </tr>
+  </table>
+  <div class="folio-foot">The Firstname Times — September 2, 2026 — A4</div>
+</div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# Render intermediates and local edition work
+outputs/
+output/
+editions/
+examples/img/
+examples/preview-*.png
+examples/_probe.html
+examples/_probe.pdf
+**/preview-*.png
+**/_probe.html
+**/_probe.pdf
+
+# OS
+.DS_Store

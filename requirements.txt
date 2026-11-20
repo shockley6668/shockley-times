@@ -1,0 +1,4 @@
+weasyprint==69.0
+pillow>=10
+numpy>=1.26
+pypdf>=4
