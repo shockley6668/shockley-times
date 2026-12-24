@@ -7,6 +7,7 @@ Usage:
   python render.py --placeholders   # fill any missing holes from layout/img-template
   python render.py --previews       # also write preview-*.png next to the PDF
   python render.py --output path.pdf
+  python render.py --motto "We checked your phone, so you don't have to."   # exact motto check
 
 Raw images go in <edition>/img-raw/ using the hole names below
 (any of .png/.jpg/.jpeg/.webp). Processed output is written to <edition>/img/.
@@ -37,6 +38,12 @@ HOLES = {
     "comic-1":    (2.56, 2.56, 563, 563, "comic", "comic-1.png"),
     "comic-2":    (2.56, 2.56, 563, 563, "comic", "comic-2.png"),
     "comic-3":    (2.56, 2.56, 563, 563, "comic", "comic-3.png"),
+    # Dense layout (layout/dense-template.html): taller leads, narrow rail photos.
+    "d1-lead":    (5.21, 2.10, 1146, 462, "photo", "a1-lead.png"),
+    "d2-rail":    (2.46, 0.74, 541, 163, "photo", "a1-weather.png"),
+    "d3-lead":    (5.21, 1.97, 1146, 433, "photo", "a3-lead.png"),
+    "d3-rail":    (2.46, 0.62, 541, 136, "photo", "a3-cindy.png"),
+    "d4-rail":    (2.46, 1.04, 541, 229, "photo", "a1-weather.png"),
 }
 
 
@@ -122,6 +129,63 @@ def process(name, spec, placeholders, raw_dir, out_dir, tpl_dir):
     return "processed"
 
 
+BANNED = ["lorem", "ipsum", "placeholder", "example.org", "TODO", "TK ", ">None<"]
+
+
+def qa_rules(html_path, raw_dir, motto=None, placeholders=False):
+    """Hard content rules on top of the page count.
+
+    Checks: exactly SHEETS sheets, a motto line (and, with --motto, the exact text),
+    folios A1..A4, at least one image per sheet, every img/<hole>.png is a declared
+    hole with an img-raw file, and no placeholder text.
+    """
+    import re
+    text = open(html_path, encoding="utf-8").read()
+    msgs, ok = [], True
+    sheets = re.split(r'<section class="sheet', text)[1:]
+    if len(sheets) != SHEETS:
+        ok = False
+        msgs.append(f"FAIL sheet count {len(sheets)} != {SHEETS}")
+    else:
+        msgs.append(f"ok {SHEETS} sheets")
+    m = re.search(r'<div class="motto">(.*?)</div>', text, re.S)
+    found = (m.group(1).strip() if m else "").replace("&#8217;", "'").replace("\u2019", "'")
+    if not found:
+        ok = False
+        msgs.append("FAIL motto line missing")
+    elif motto is not None and found != motto:
+        ok = False
+        msgs.append(f"FAIL motto is {found!r}, expected {motto!r}")
+    else:
+        msgs.append("ok motto" + (" exact" if motto is not None else " present"))
+    for i in range(1, SHEETS + 1):
+        if f"A{i}" not in text:
+            ok = False
+            msgs.append(f"FAIL folio A{i} missing")
+    for i, sh in enumerate(sheets, 1):
+        if "<img" not in sh:
+            ok = False
+            msgs.append(f"FAIL sheet A{i} has no image")
+    refs = sorted(set(re.findall(r'src="img/([A-Za-z0-9_-]+)\.png"', text)))
+    for r in refs:
+        if r not in HOLES:
+            ok = False
+            msgs.append(f"FAIL img/{r}.png is not a declared hole")
+        elif find_raw(raw_dir, r) is None and not placeholders:
+            ok = False
+            msgs.append(f"FAIL hole {r} has no img-raw file")
+    msgs.append(f"ok holes referenced: {refs}")
+    if "EXAMPLE EDITION" in text:
+        msgs.append("skip banned-text check (fictional example edition)")
+        return ok, msgs
+    low = text.lower()
+    for word in BANNED:
+        if word.lower() in low:
+            ok = False
+            msgs.append(f"FAIL banned text: {word!r}")
+    return ok, msgs
+
+
 def needed_holes(html_path):
     """Only require holes actually referenced by the edition HTML."""
     text = open(html_path, encoding="utf-8").read()
@@ -139,6 +203,11 @@ def main():
     parser.add_argument("--placeholders", action="store_true")
     parser.add_argument("--previews", action="store_true")
     parser.add_argument("--output", default=None, help="PDF path (default: <edition>/sample.pdf)")
+    parser.add_argument(
+        "--motto",
+        default=None,
+        help="Require this exact motto line (QA RULES). Without it, any non-empty motto passes.",
+    )
     args = parser.parse_args()
 
     edition = args.edition
@@ -198,9 +267,13 @@ def main():
     print(f"PDF: {pdf_path}\nPages: {pages} (expected {SHEETS}); overflow probe pages: {probe_pages}")
     ok = pages == SHEETS and probe_pages == SHEETS
     print("QA PAGE COUNT:", "PASS" if ok else "FAIL - a sheet overflowed; recut before delivering")
+    rules_ok, rule_msgs = qa_rules(html_path, raw_dir, args.motto, args.placeholders)
+    for msg in rule_msgs:
+        print("  rule:", msg)
+    print("QA RULES:", "PASS" if rules_ok else "FAIL")
     if args.placeholders:
         print("NOTE: placeholder render - NOT deliverable.")
-    sys.exit(0 if ok else 1)
+    sys.exit(0 if (ok and rules_ok) else 1)
 
 
 if __name__ == "__main__":

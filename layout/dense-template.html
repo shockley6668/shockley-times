@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="VISUAL LAYOUT REFERENCE ONLY for the dense four-page layout. Bracketed text describes what goes in each slot; it is not editorial copy. docs/DENSE-EDITION.md lists the sections and sources.">
+<title>Dense layout — Template</title>
+<!-- In an edition directory, link ../../layout/edition.css and ../../layout/dense.css instead. -->
+<link rel="stylesheet" href="edition.css">
+<link rel="stylesheet" href="dense.css">
+</head>
+<body>
+
+<!-- ============================ A1: Your Day ============================ -->
+<section class="sheet">
+<div class="canvas">
+  <header class="masthead">
+    <div class="motto">[Motto, exact text]</div>
+    <div class="nameplate">The [Name] Times</div>
+    <div class="mast-rules"></div>
+    <div class="dateline">Vol. 1 — [Weekday, Month D, YYYY] — [City] — As of [H:MM A.M.]</div>
+  </header>
+  <table class="a1-main">
+    <tr>
+      <td class="lead-td">
+        <div class="kicker">[Day note · Topic · Lead]</div>
+        <h1 class="hed-a1">[Lead headline: the single most useful story today]</h1>
+        <p class="deck">[One-sentence deck with the key number.]</p>
+        <img class="img-a1" src="img/d1-lead.png" alt="[Source figure matching the lead]">
+        <div class="cap">[Caption with figure number and source.]</div>
+        <table class="body2">
+          <tr>
+            <td class="c1 b"><p>[Lead story, 2–3 short paragraphs, ending with "Why it matters:" and the link.]</p></td>
+            <td class="c2 b"><div class="k2">Your Day</div><p>[Calendar shape, inbox summary, which sources were skipped.]</p></td>
+          </tr>
+        </table>
+        <div class="block-label">Today &amp; Tomorrow</div>
+        <table class="list-block"><tr>
+          <td class="list-time">[Time]</td>
+          <td><div class="list-title">[Event]</div><p class="list-dek">[Note]</p></td>
+          <td class="list-meta">[Tag]</td>
+        </tr></table>
+      </td>
+      <td class="rail-td">
+        <div class="block-label">Weather · [City]</div>
+        <div class="wx-hl">[High / Low or trend] <span>[Label]</span></div>
+        <p class="wx-body">[Sourced forecast text. If no numbers are available, say so; never invent them.]</p>
+        <div class="block-label">Needs a Look</div>
+        <div class="look"><div class="look-k">[Sender] <span class="r">[Time]</span></div><p>[One-line summary. No links or codes from mail.]</p></div>
+        <div class="block-label">Coming Up</div>
+        <div class="week-item"><strong>[Day M/D]</strong> — [Deadline or event.]</div>
+      </td>
+    </tr>
+  </table>
+  <table class="band">
+    <tr>
+      <td class="l"><div class="block-label">Canada</div><p>[Local or national news item with source.]</p></td>
+      <td class="mid"><div class="block-label">Jobs</div><p>[One or two openings that fit the reader.]</p></td>
+      <td class="r"><div class="block-label">Free This Week</div><p>[Free tool, credit or event.]</p></td>
+    </tr>
+  </table>
+  <div class="folio-foot">The [Name] Times — [Month D, YYYY] — A1</div>
+</div>
+</section>
+
+<!-- ============================ A2: Robotics & AI ============================ -->
+<section class="sheet sheet-interior">
+<div class="canvas">
+  <table class="folio-top"><tr><td class="folio-l">The [Name] Times</td><td class="folio-c">[Weekday, Month D, YYYY]</td><td class="folio-r">A2</td></tr></table>
+  <div class="section-row">Robotics &amp; Embodied AI</div>
+  <table class="row"><tr>
+    <td class="sp4">
+      <div class="kicker">[Topic · Source]</div>
+      <h2 class="hed-inbox">[Feature headline]</h2>
+      <p class="deck-in">[Deck]</p>
+      <table class="body2" style="width:5.13in"><tr>
+        <td class="c1 b"><p>[Body]</p></td>
+        <td class="c2 b"><p>[Body, then "Why it matters:" and link.]</p></td>
+      </tr></table>
+    </td>
+    <td class="sp2">
+      <img class="img-rail2" src="img/d2-rail.png" alt="[Figure from the feature]">
+      <div class="cap">[Caption]</div>
+      <div class="block-label">Industry Wire</div>
+      <div class="item2"><div class="hed-s">[Short headline]</div><p class="b">[Two sentences.] <span class="src">Source: [Outlet, date].</span></p></div>
+    </td>
+  </tr></table>
+  <div class="rule-top"></div>
+  <table class="row"><tr>
+    <td class="sp4"><div class="kicker">[Second feature]</div><h2 class="hed-md">[Headline]</h2><p class="b">[Body]</p></td>
+    <td class="sp2"><div class="block-label">Numbers of the Day</div>
+      <table class="dl"><tr><td class="w">[Figure]</td><td>[What it measures, page ref.]</td></tr></table>
+    </td>
+  </tr></table>
+  <div class="rule-top"></div>
+  <table class="row"><tr>
+    <td class="c3a"><div class="k2">[Kicker]</div><div class="hed-s">[Brief]</div><p class="b">[Brief body]</p></td>
+    <td class="c3b"><div class="k2">[Kicker]</div><div class="hed-s">[Brief]</div><p class="b">[Brief body]</p></td>
+    <td class="c3b"><div class="k2">Reading list</div><div class="hed-s">[Digest picks]</div><p class="b">[Titles and authors]</p></td>
+  </tr></table>
+  <div class="folio-foot">The [Name] Times — [Month D, YYYY] — A2</div>
+</div>
+</section>
+
+<!-- ============================ A3: Papers ============================ -->
+<section class="sheet sheet-interior">
+<div class="canvas">
+  <table class="folio-top"><tr><td class="folio-l">The [Name] Times</td><td class="folio-c">[Weekday, Month D, YYYY]</td><td class="folio-r">A3</td></tr></table>
+  <div class="section-row">Papers: RoboDaily Picks &amp; AlphaXiv</div>
+  <table class="row"><tr>
+    <td class="sp4">
+      <div class="kicker">RoboDaily · [Issue date] · Pick [n] · <span class="score">[score]/100</span></div>
+      <h2 class="hed-inbox">[Paper headline]</h2>
+      <img class="img-a3" src="img/d3-lead.png" alt="[Paper teaser figure]">
+      <div class="cap">[Caption, arXiv id]</div>
+      <table class="body2" style="width:5.13in"><tr><td class="c1 b"><p>[Body]</p></td><td class="c2 b"><p>[Body, why it matters, link]</p></td></tr></table>
+    </td>
+    <td class="sp2">
+      <div class="kicker">RoboDaily · Pick [n] · <span class="score">[score]/100</span></div>
+      <div class="hed-md">[Second paper]</div>
+      <img class="img-rail3" src="img/d3-rail.png" alt="[Paper figure]">
+      <div class="cap">[Caption]</div>
+      <p class="b">[Body]</p>
+    </td>
+  </tr></table>
+  <div class="rule-top"></div>
+  <table class="row"><tr>
+    <td class="c4"><div class="hed-s">[Finding]</div><p class="b">[Two sentences, arXiv id]</p></td>
+    <td class="c4"><div class="hed-s">[Finding]</div><p class="b">[Two sentences, arXiv id]</p></td>
+    <td class="c4"><div class="hed-s">[Finding]</div><p class="b">[Two sentences, arXiv id]</p></td>
+    <td class="c4"><div class="hed-s">[Finding]</div><p class="b">[Two sentences, arXiv id]</p></td>
+  </tr></table>
+  <div class="folio-foot">The [Name] Times — [Month D, YYYY] — A3</div>
+</div>
+</section>
+
+<!-- ============================ A4: Policy, local, opportunities, English ============================ -->
+<section class="sheet sheet-interior">
+<div class="canvas">
+  <table class="folio-top"><tr><td class="folio-l">The [Name] Times</td><td class="folio-c">[Weekday, Month D, YYYY]</td><td class="folio-r">A4</td></tr></table>
+  <div class="section-row">Policy, Canada &amp; Opportunities</div>
+  <table class="row"><tr>
+    <td class="sp4"><div class="kicker">Policy &amp; Politics</div>
+      <div class="item2"><div class="hed-md">[Neutral policy headline]</div><p class="b">[What happened, why it matters.] <span class="src">Source: [Outlet, date].</span></p></div>
+    </td>
+    <td class="sp2"><div class="kicker">[Local connection]</div><div class="hed-s">[Headline]</div>
+      <img class="img-rail4" src="img/d4-rail.png" alt="[Figure]"><div class="cap">[Caption]</div><p class="b">[Body]</p>
+    </td>
+  </tr></table>
+  <div class="rule-top"></div>
+  <div class="kicker">Deadlines, Competitions &amp; Free Stuff</div>
+  <table class="dl"><tr><td class="w">[Mon D]</td><td><strong>[Name]</strong> — [prize or offer, what to do].</td></tr></table>
+  <div class="rule-top"></div>
+  <div class="kicker">English Corner · Everyday North American expressions</div>
+  <table class="row"><tr>
+    <td class="c3a"><div class="xp"><span class="t">[Expression]</span><p>[Meaning.] <span class="ex">"[Example]"</span></p></div></td>
+    <td class="c3b"><div class="xp"><span class="t">[Expression]</span><p>[Meaning.] <span class="ex">"[Example]"</span></p></div></td>
+    <td class="c3b"><div class="xp"><span class="t">[Canadian expression]</span><p>[Meaning.] <span class="ex">"[Example]"</span></p></div></td>
+  </tr></table>
+  <div class="folio-foot">The [Name] Times — [Month D, YYYY] — A4</div>
+</div>
+</section>
+
+</body>
+</html>
