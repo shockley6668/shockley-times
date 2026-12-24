@@ -1,0 +1,45 @@
+/* Dense layer for the personal newspaper.
+   Load after edition.css. Adds smaller brief type, mixed-width rows (sp4 + sp2 rail,
+   three or four brief columns), a dated deadline list, an English corner, and the
+   image sizes for the d*-holes declared in render.py. */
+/* Density layer for The Shockley Times: smaller brief type, mixed column widths, vertical rails. */
+  .img-a1 { width: 5.14in; height: 2.10in; object-fit: cover; margin: 0 0 0.06in; }
+  .img-rail2 { width: 2.46in; height: 0.74in; object-fit: cover; margin: 0.02in 0 0.03in; }
+  .img-a3 { width: 5.14in; height: 1.97in; object-fit: cover; margin: 0 0 0.05in; }
+  .img-rail3 { width: 2.46in; height: 0.62in; object-fit: cover; margin: 0.02in 0 0.03in; }
+  .img-rail4 { width: 2.46in; height: 1.04in; object-fit: cover; margin: 0.02in 0 0.03in; }
+  .cap { font-family: "Libre Franklin", sans-serif; font-size: 5.4pt; line-height: 6.6pt; margin: 0 0 0.06in; color: #111; }
+  .b p, p.b { font-size: 7.5pt; line-height: 8.9pt; margin: 0 0 0.045in; text-align: justify; hyphens: auto; }
+  .b p:last-child { margin-bottom: 0; }
+  .src { font-family: "Libre Franklin", sans-serif; font-size: 5.5pt; line-height: 6.6pt; letter-spacing: 0.04em; margin: 0.02in 0 0; }
+  .why { font-family: "Libre Franklin", sans-serif; font-weight: 800; font-size: 5.9pt; letter-spacing: 0.06em; text-transform: uppercase; }
+  .hed-md { font-family: "Newsreader Display", serif; font-weight: 800; font-size: 13pt; line-height: 14.2pt; margin: 0 0 0.03in; hyphens: none; }
+  .hed-s { font-family: "Newsreader Hed", serif; font-weight: 700; font-size: 9.4pt; line-height: 10.6pt; margin: 0 0 0.02in; hyphens: none; }
+  .deck-s { font-family: "Newsreader Deck", serif; font-style: italic; font-size: 8pt; line-height: 9.6pt; margin: 0 0 0.04in; hyphens: none; }
+  .k2 { font-family: "Libre Franklin", sans-serif; font-weight: 800; font-size: 5.8pt; letter-spacing: 0.16em; text-transform: uppercase; margin: 0 0 0.025in; }
+  .row { width: 7.86in; table-layout: fixed; }
+  .row td { vertical-align: top; }
+  .rule-top { border-top: 1.0pt solid #111; padding-top: 0.07in; margin-top: 0.06in; }
+  .hair-top { border-top: 0.38pt solid #111; padding-top: 0.06in; margin-top: 0.05in; }
+  .c3a { width: 2.56in; padding: 0 0.08in 0 0; }
+  .c3b { width: 2.65in; padding: 0 0.08in 0 0.10in; border-left: 0.38pt solid #111; }
+  .c4 { width: 1.965in; padding: 0 0.07in 0 0.08in; border-left: 0.38pt solid #111; }
+  .c4:first-child { border-left: 0; padding-left: 0; }
+  .sp4 { width: 5.21in; padding: 0 0.08in 0 0; }
+  .sp2 { width: 2.65in; padding: 0 0 0 0.10in; border-left: 0.38pt solid #111; }
+  .item2 { margin: 0 0 0.07in; }
+  .item2:last-child { margin-bottom: 0; }
+  .score { font-family: "Libre Franklin", sans-serif; font-weight: 800; font-size: 6.4pt; letter-spacing: 0.06em; }
+  .xp { margin: 0 0 0.05in; }
+  .xp .t { font-family: "Newsreader Hed", serif; font-weight: 700; font-size: 8.4pt; }
+  .xp p { font-size: 7.3pt; line-height: 8.6pt; margin: 0; }
+  .xp .ex { font-family: "Newsreader Deck", serif; font-style: italic; }
+  .dl { width: 100%; table-layout: fixed; margin: 0 0 0.03in; }
+  .dl td { font-size: 7.2pt; line-height: 8.5pt; padding: 0.02in 0 0.025in; border-top: 0.35pt solid #111; vertical-align: top; }
+  .dl .w { width: 0.62in; font-family: "Libre Franklin", sans-serif; font-weight: 800; font-size: 5.9pt; letter-spacing: 0.06em; text-transform: uppercase; padding-right: 0.05in; }
+  .list-block { width: 5.14in; }
+  .look p { font-size: 7.2pt; line-height: 8.5pt; }
+  .band p { font-size: 7.2pt; line-height: 8.6pt; }
+  .jum { width: 100%; table-layout: fixed; margin: 0.03in 0 0.02in; }
+  .jum td { text-align: center; font-family: "Newsreader Hed", serif; font-weight: 700; font-size: 9pt; letter-spacing: 0.16em; padding: 0.02in 0; }
+  .jum-ans { font-family: "Libre Franklin", sans-serif; font-size: 5.2pt; transform: rotate(180deg); text-align: center; margin-top: 0.03in; }
